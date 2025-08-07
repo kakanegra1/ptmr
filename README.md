@@ -1,0 +1,2 @@
+# ptmr
+server ya
